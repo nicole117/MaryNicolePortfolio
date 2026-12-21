@@ -8,8 +8,8 @@ html {
 
 html, body {
   width: 100% !important;
-  max-width: 1366px;
-  margin: 0 auto;
+  max-width: none;
+  margin: 0;
   overflow-x: hidden;
 }
 
@@ -1569,5 +1569,47 @@ html.pt-fallback.pt-leave::before {
   .skills .scard.paid .tools {
     align-items: center;
     margin-top: 18px;
+  }
+}
+
+/*
+  Wide screens: bands paint edge to edge, while the original 1366px
+  content frame stays centered. Below 1367px the extra gutter is unused,
+  so laptop and phone layouts are unchanged.
+*/
+@media (min-width: 1367px) {
+  body > section,
+  body > footer,
+  body > nav {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+  }
+
+  body > section:not(.hero),
+  body > footer,
+  body > nav {
+    padding-left: calc(72px + (100% - 1366px) / 2) !important;
+    padding-right: calc(72px + (100% - 1366px) / 2) !important;
+  }
+
+  /* Content Creation brand strip uses 56px side padding. */
+  body > section.jump {
+    padding-left: calc(56px + (100% - 1366px) / 2) !important;
+    padding-right: calc(56px + (100% - 1366px) / 2) !important;
+  }
+
+  .hero > .nav,
+  .hero > .hcenter {
+    left: calc((100% - 1366px) / 2);
+    right: calc((100% - 1366px) / 2);
+  }
+
+  .hero > .htext {
+    left: calc((100% - 1366px) / 2 + 72px);
+  }
+
+  .hero > .archwrap {
+    right: calc((100% - 1366px) / 2 + 104px);
   }
 }
