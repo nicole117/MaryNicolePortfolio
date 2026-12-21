@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="color-scheme" content="light">
+<style>html, body { background-color: #FFFDF7; color-scheme: light; }</style>
+<script src="assets/page-transitions.js"></script>
+<meta charset="utf-8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Content Creation — Mary Nicole Lumanlan</title>
+<meta name="description" content="Mary Nicole Lumanlan — Digital Marketing &amp; E-Commerce Specialist portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rowdies:wght@400;700&display=swap" rel="stylesheet"><style>
+
+
+
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#111;--lime:#E5F29A;--peach:#FBD8C8;--mint:#D5EFE0;--cream:#FAF6F0;--butter:#FBF2A8;--pink:#FBD1E4;}
+body{width:1366px;background:#fff;font-family:Inter,sans-serif;color:var(--ink);}
+img{display:block}
+section{position:relative}
+
+/* HERO */
+.hero{position:relative;height:470px;overflow:hidden;
+ background:
+  radial-gradient(55% 80% at 6% 18%, #FAD1E6 0%, rgba(250,209,230,0) 70%),
+  radial-gradient(55% 90% at 52% 62%, #FFE0C8 0%, rgba(255,224,200,0) 70%),
+  radial-gradient(55% 90% at 96% 28%, #FBF2A8 0%, rgba(251,242,168,0) 75%),
+  linear-gradient(120deg,#FAD1E6 0%,#FFE0C8 50%,#FBF2A8 100%);}
+.sun{position:absolute;pointer-events:none}
+.nav{position:absolute;top:0;left:0;right:0;height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 72px;z-index:3}
+.brand{display:flex;align-items:center;gap:12px;font-family:Rowdies;font-size:22px}
+.brand .dot{width:34px;height:34px;border-radius:50%;background:#111;color:#FBF2A8;display:flex;align-items:center;justify-content:center;font-size:15px;letter-spacing:-.5px}
+.navlinks{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.72);border:2px solid #111;border-radius:999px;padding:6px 8px;box-shadow:4px 4px 0 #111}
+.navlinks a{font-size:14.5px;font-weight:650;padding:7px 15px;border-radius:999px;color:#111;text-decoration:none}
+.navlinks a.on{background:#111;color:#fff}
+.hcenter{position:absolute;left:0;right:0;top:150px;text-align:center;z-index:2;padding:0 80px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;background:#fff;border-radius:999px;padding:9px 20px;font-weight:800;font-size:13px;letter-spacing:2.2px;border:2px solid #111;box-shadow:3px 3px 0 #111}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:#E8745A;display:inline-block}
+.h1{font-family:Rowdies;font-weight:700;font-size:104px;line-height:.98;margin-top:24px;letter-spacing:-1.5px}
+.hsub{margin:20px auto 0;font-family:Rowdies;font-weight:400;font-size:24px;line-height:1.3;white-space:nowrap}
+.ticker{position:absolute;left:0;right:0;bottom:0;height:56px;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;white-space:nowrap;font-family:Rowdies;font-weight:400;font-size:18px;letter-spacing:2.4px;z-index:4}
+.ticker span{padding:0 26px}
+.ticker b{color:#E5F29A;font-weight:400;padding:0 4px}
+
+/* JUMP */
+.jump{background:var(--lime);padding:64px 72px 72px;text-align:center}
+.kick{display:inline-flex;align-items:center;gap:12px;font-size:14px;font-weight:800;letter-spacing:2.6px;text-transform:uppercase}
+.kick i{width:28px;height:3px;background:#111;display:inline-block;border-radius:2px}
+.jhelp{margin-top:12px;font-size:16px;font-weight:550;color:#222}
+.jgrid{margin-top:36px;display:flex;flex-direction:column;gap:22px;align-items:center}
+.jrow{display:flex;gap:22px;justify-content:center}
+.jpill{width:280px;height:124px;background:#fff;border:2.5px solid #111;border-radius:22px;box-shadow:5px 5px 0 #111;display:flex;align-items:center;justify-content:center;position:relative;padding:14px 40px 14px 22px}
+.jpill img{max-width:100%;max-height:94px;object-fit:contain}
+.jpill .go{position:absolute;right:11px;bottom:11px;width:26px;height:26px;border-radius:50%;background:#111;color:#fff;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center}
+
+/* BRANDS */
+.brandsec{padding:76px 72px 84px}
+.bgrid{display:grid;grid-template-columns:470px 1fr;gap:56px;align-items:center}
+.bgrid.rev{grid-template-columns:1fr 470px}
+.info{display:flex;flex-direction:column;align-items:flex-start}
+.meta{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.num{font-family:Rowdies;font-size:16px;background:#111;color:#fff;border-radius:999px;padding:4px 13px;letter-spacing:.5px}
+.ind{font-size:12.5px;font-weight:800;letter-spacing:2px;text-transform:uppercase;border:2px solid #111;border-radius:999px;padding:5px 13px;background:#fff}
+.logo{height:118px;display:flex;align-items:center}
+.logo img{max-height:118px;max-width:330px;object-fit:contain}
+.logo.sq img{max-height:124px}
+.desc{margin-top:24px;font-size:18.5px;line-height:1.62;font-weight:470;color:#1d1d1d;max-width:460px}
+.stats{display:flex;gap:16px;margin-top:28px;flex-wrap:wrap}
+.stat{background:#fff;border:2.5px solid #111;border-radius:18px;box-shadow:4px 4px 0 #111;padding:14px 20px 13px;min-width:150px;text-align:center}
+.stat .v{font-family:Rowdies;font-weight:700;font-size:40px;line-height:1}
+.stat .l{margin-top:7px;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;line-height:1.35}
+.note{margin-top:16px;font-size:13.5px;font-style:italic;font-weight:550;color:#333}
+.actions{display:flex;align-items:center;gap:22px;margin-top:30px;flex-wrap:wrap}
+.see{display:inline-flex;align-items:center;gap:10px;background:#111;color:#fff;border:2.5px solid #111;border-radius:999px;padding:13px 28px;font-family:Rowdies;font-weight:400;font-size:18px;letter-spacing:.6px;box-shadow:5px 5px 0 rgba(17,17,17,.28)}
+.see span{color:#FBF2A8}
+.handles{display:flex;flex-direction:column;gap:7px}
+.handle{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:700}
+.handle img{width:22px;height:22px;object-fit:contain}
+.web{font-size:15px;font-weight:700;text-decoration:underline;text-underline-offset:3px;color:#1d3fd1}
+
+.visuals{display:flex;justify-content:center;align-items:flex-start;gap:30px}
+.b-nakoko .logo,.b-creme .logo{height:auto}
+.b-nakoko .logo img,.b-creme .logo img{max-height:none}
+.ph{display:flex;flex-direction:column;align-items:center}
+.ph img{height:470px;width:auto;filter:drop-shadow(7px 7px 0 rgba(17,17,17,.9))}
+.ph.sm img{height:440px}
+.cap{margin-top:18px;text-align:center}
+.cap .v{font-family:Rowdies;font-weight:700;font-size:42px;line-height:1}
+.cap .l{margin-top:7px;font-size:12.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;line-height:1.35}
+.gridshot{border:2.5px solid #111;border-radius:14px;box-shadow:7px 7px 0 #111;overflow:hidden;background:#fff}
+.gridshot img{width:100%;height:100%;object-fit:cover}
+.yt{display:flex;flex-direction:column;align-items:center}
+.ytcap{margin-top:18px;font-family:Rowdies;font-weight:700;font-size:27px;line-height:1.15;text-align:center}
+.ba{display:flex;flex-direction:column;align-items:center}
+.balab{margin-top:14px;font-family:Rowdies;font-weight:400;font-size:17px;letter-spacing:2.4px;border:2px solid #111;border-radius:999px;padding:5px 18px;background:#fff}
+
+/* SKILLS */
+.sk{background:var(--lime);padding:70px 72px 78px;text-align:center}
+.h2{font-family:Rowdies;font-weight:700;font-size:58px;line-height:1.02;letter-spacing:-.5px;margin-top:14px}
+.skcard{margin:44px auto 0;width:1180px;background:#fff;border:2.5px solid #111;border-radius:26px;box-shadow:7px 7px 0 #111;padding:30px 40px 32px;display:flex;justify-content:space-around;align-items:center}
+.tool{display:flex;flex-direction:column;align-items:center;gap:12px;width:180px}
+.tico{height:76px;display:flex;align-items:center;justify-content:center}
+.tico img{max-height:70px;max-width:80px;object-fit:contain}
+.tico img.wide{max-width:190px;max-height:64px}
+.skcard .tico img.capcut{max-width:196px;max-height:68px;width:auto;height:68px;border:0;box-shadow:none;background:transparent}
+.tool span{font-size:17px;font-weight:750}
+
+/* FOOTER */
+footer{background:#111;color:#fff;padding:46px 72px 40px}
+.frow{display:flex;justify-content:space-between;align-items:center}
+.fname{font-family:Rowdies;font-size:34px;color:#FBF2A8}
+.frole{margin-top:6px;font-size:15px;font-weight:500;color:#ddd}
+.fcontact{display:flex;flex-direction:column;gap:8px;font-size:16px;font-weight:600;text-align:right}
+.fnav{margin-top:30px;padding-top:22px;border-top:1px solid #444;display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600;color:#ddd}
+.fnav .links{display:flex;gap:26px}
+.fnav .links span{color:#fff}
+
+/* JUMP v2 */
+.jump{background:#FAF6F0;padding:62px 56px 58px;text-align:center}
+.jhelp{margin-top:12px;font-size:16px;font-weight:550;color:#333}
+.jstrip{margin-top:40px;display:flex;flex-direction:column;gap:26px;align-items:center}
+.jrow{display:flex;align-items:center;justify-content:center;gap:64px}
+.jlogo{flex:none;width:270px;height:160px;display:flex;align-items:center;justify-content:center;padding:8px}
+.jlogo img{max-width:270px;max-height:130px;object-fit:contain}
+.jlogo.butterchip{flex:1.05}
+.butterchip img, .logochip img{}
+.jlogo.butterchip img{background:#2B2118;border-radius:18px;padding:14px 16px;max-height:150px;width:190px;box-shadow:5px 5px 0 #D9B441}
+.jslot{position:relative;flex:none;width:270px;height:164px;display:flex;align-items:center;justify-content:center}
+.flipcard{width:100%;height:164px;background:#D95F28;color:#fff;border:2.5px solid #111;border-radius:22px;box-shadow:6px 6px 0 #111;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:16px 18px}
+.fc-ind{font-size:12px;font-weight:800;letter-spacing:2.2px;border:1.5px solid #fff;border-radius:999px;padding:3px 12px}
+.fc-desc{font-family:Rowdies;font-weight:400;font-size:19px;line-height:1.22}
+.fc-jump{display:inline-flex;align-items:center;gap:7px;background:#fff;color:#111;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.hoverlab{position:absolute;top:-16px;left:50%;transform:translateX(-50%) rotate(-3deg);background:#111;color:#FBF2A8;font-size:11px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;border-radius:999px;padding:5px 12px;white-space:nowrap;z-index:2}
+.cursor{position:absolute;right:14px;bottom:-14px;filter:drop-shadow(2px 2px 0 rgba(0,0,0,.15));z-index:3}
+.jnote{margin-top:34px;font-size:14px;font-weight:650;color:#444}
+.jnote span{display:inline-block;border-bottom:1.5px dashed #999;padding-bottom:3px}
+
+/* BRAND SECTIONS v2 */
+.brandsec{border-top:0}
+.brandsec:before{content:'';position:absolute;top:0;left:0;right:0;height:10px;background:linear-gradient(90deg,var(--accent) 0%,var(--accent) 78%,var(--accent2) 78%,var(--accent2) 100%)}
+.num{background:var(--numbg);color:var(--numfg)}
+.ind{border-color:var(--accent);color:var(--ink2);background:#fff}
+.stat{background:var(--statbg);border-color:var(--statbd);box-shadow:4px 4px 0 var(--statbd)}
+.stat .v{color:var(--ink2)}
+.see{background:var(--btn);border-color:#111;color:var(--btnfg);box-shadow:5px 5px 0 #111}
+.see span{color:var(--btnfg)}
+.cap .v{color:var(--ink2)}
+.balab{border-color:var(--accent);color:var(--ink2)}
+.ytcap{color:var(--ink2)}
+.logochip{background:#FFFFFF;border:2.5px solid #F2C94C;border-radius:22px;padding:18px 22px;box-shadow:6px 6px 0 #F2C94C;display:inline-flex}
+.logochip img{max-height:118px}
+
+/* JUMP v3 branded rectangle buttons */
+.jrow{gap:30px}
+.jslot{width:276px;height:150px}
+.flipcard{height:150px}
+.jbtn{position:relative;flex:none;width:276px;height:150px;border:2.5px solid #111;border-radius:22px;display:flex;align-items:center;justify-content:center;padding:16px 22px}
+.jbtn img{max-width:100%;max-height:116px;object-fit:contain;display:block}
+.jbtn .go{position:absolute;right:11px;bottom:11px;width:26px;height:26px;border-radius:50%;background:#111;color:#fff;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.jb-nakoko{background:#EFE7FA;box-shadow:6px 6px 0 #6B4E9B}
+.jb-butter{background:#FFFFFF;box-shadow:6px 6px 0 #F2C94C}
+.jb-creme{background:#FFEBEF;box-shadow:6px 6px 0 #D96B7C}
+.jb-peak{background:#E8EAFC;box-shadow:6px 6px 0 #4B3FBF}
+.jb-strong{background:#041E41;box-shadow:6px 6px 0 #D4A44C}
+.jb-strong .go{background:#FBCF41;color:#041E41}
+.jb-agrader{background:#FFF0E5;box-shadow:6px 6px 0 #E86A33}
+.flipcard{box-shadow:6px 6px 0 #8E3A14}
+
+/* Chia flip card charcoal */
+.flipcard{background:#18181B;color:#fff;border-color:#111;box-shadow:6px 6px 0 #F5E28A}
+.fc-ind{border-color:rgba(255,255,255,.6);color:#E6E6E6}
+.fc-jump{background:#F5E28A;color:#18181B}
+
+.see{text-decoration:none;cursor:pointer}
+.see.soon{cursor:default;opacity:.78;box-shadow:4px 4px 0 #111}
+.phonevid{position:relative;height:470px;aspect-ratio:9/16;background:#111;border:3px solid #18181B;border-radius:38px;padding:11px 9px 12px;filter:drop-shadow(7px 7px 0 rgba(17,17,17,.9));box-sizing:border-box}
+.phonevid.sm{height:440px}
+.phonevid:before{content:"";position:absolute;top:16px;left:50%;width:72px;height:16px;margin-left:-36px;background:#111;border-radius:0 0 12px 12px;z-index:2;pointer-events:none}
+.phonevid video{display:block;width:100%;height:100%;object-fit:cover;border-radius:28px;background:#000}
+.pvctrl{position:absolute;right:16px;bottom:18px;display:flex;gap:6px;z-index:3}
+.pvbtn{width:32px;height:32px;border-radius:50%;border:2px solid #18181B;background:#FBF2A8;box-shadow:2px 2px 0 #18181B;display:inline-flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
+.pvbtn svg{width:15px;height:15px;max-width:none}
+.pvbtn .ico-pause,.pvbtn .ico-sound{display:none}
+.phonevid.is-paused .pvbtn .ico-play{display:block}
+.phonevid.is-paused .pvbtn .ico-pause{display:none}
+.phonevid:not(.is-paused) .pvbtn .ico-play{display:none}
+.phonevid:not(.is-paused) .pvbtn .ico-pause{display:block}
+.phonevid.is-unmuted .pvmute .ico-muted{display:none}
+.phonevid.is-unmuted .pvmute .ico-sound{display:block}
+.pvbtn:focus-visible{outline:3px solid #18181B;outline-offset:2px}
+</style>
+<link rel="stylesheet" href="css/site.css">
+</head><body>
+<section class="hero">
+  <svg class="sun" style="left:-150px;top:-170px" width="440" height="440" viewBox="0 0 440 440"><path d="M220 220 L450.0 220.0 A230 230 0 0 1 449.0 241.6 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L444.2 271.2 A230 230 0 0 1 438.4 292.1 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L427.2 319.8 A230 230 0 0 1 416.9 338.9 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L399.8 363.4 A230 230 0 0 1 385.5 379.7 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L363.4 399.8 A230 230 0 0 1 345.8 412.5 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L319.8 427.2 A230 230 0 0 1 299.8 435.7 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L271.2 444.2 A230 230 0 0 1 249.9 448.1 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L220.0 450.0 A230 230 0 0 1 198.4 449.0 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L168.8 444.2 A230 230 0 0 1 147.9 438.4 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L120.2 427.2 A230 230 0 0 1 101.1 416.9 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L76.6 399.8 A230 230 0 0 1 60.3 385.5 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L40.2 363.4 A230 230 0 0 1 27.5 345.8 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L12.8 319.8 A230 230 0 0 1 4.3 299.8 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L-4.2 271.2 A230 230 0 0 1 -8.1 249.9 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L-10.0 220.0 A230 230 0 0 1 -9.0 198.4 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L-4.2 168.8 A230 230 0 0 1 1.6 147.9 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L12.8 120.2 A230 230 0 0 1 23.1 101.1 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L40.2 76.6 A230 230 0 0 1 54.5 60.3 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L76.6 40.2 A230 230 0 0 1 94.2 27.5 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L120.2 12.8 A230 230 0 0 1 140.2 4.3 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L168.8 -4.2 A230 230 0 0 1 190.1 -8.1 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L220.0 -10.0 A230 230 0 0 1 241.6 -9.0 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L271.2 -4.2 A230 230 0 0 1 292.1 1.6 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L319.8 12.8 A230 230 0 0 1 338.9 23.1 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L363.4 40.2 A230 230 0 0 1 379.7 54.5 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L399.8 76.6 A230 230 0 0 1 412.5 94.2 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L427.2 120.2 A230 230 0 0 1 435.7 140.2 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L444.2 168.8 A230 230 0 0 1 448.1 190.1 Z" fill="#FFFFFF" opacity="0.38"/></svg>
+  <svg class="sun" style="right:-170px;bottom:-120px" width="460" height="460" viewBox="0 0 440 440"><path d="M220 220 L450.0 220.0 A230 230 0 0 1 449.0 241.6 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L444.2 271.2 A230 230 0 0 1 438.4 292.1 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L427.2 319.8 A230 230 0 0 1 416.9 338.9 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L399.8 363.4 A230 230 0 0 1 385.5 379.7 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L363.4 399.8 A230 230 0 0 1 345.8 412.5 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L319.8 427.2 A230 230 0 0 1 299.8 435.7 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L271.2 444.2 A230 230 0 0 1 249.9 448.1 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L220.0 450.0 A230 230 0 0 1 198.4 449.0 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L168.8 444.2 A230 230 0 0 1 147.9 438.4 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L120.2 427.2 A230 230 0 0 1 101.1 416.9 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L76.6 399.8 A230 230 0 0 1 60.3 385.5 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L40.2 363.4 A230 230 0 0 1 27.5 345.8 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L12.8 319.8 A230 230 0 0 1 4.3 299.8 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L-4.2 271.2 A230 230 0 0 1 -8.1 249.9 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L-10.0 220.0 A230 230 0 0 1 -9.0 198.4 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L-4.2 168.8 A230 230 0 0 1 1.6 147.9 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L12.8 120.2 A230 230 0 0 1 23.1 101.1 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L40.2 76.6 A230 230 0 0 1 54.5 60.3 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L76.6 40.2 A230 230 0 0 1 94.2 27.5 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L120.2 12.8 A230 230 0 0 1 140.2 4.3 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L168.8 -4.2 A230 230 0 0 1 190.1 -8.1 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L220.0 -10.0 A230 230 0 0 1 241.6 -9.0 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L271.2 -4.2 A230 230 0 0 1 292.1 1.6 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L319.8 12.8 A230 230 0 0 1 338.9 23.1 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L363.4 40.2 A230 230 0 0 1 379.7 54.5 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L399.8 76.6 A230 230 0 0 1 412.5 94.2 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L427.2 120.2 A230 230 0 0 1 435.7 140.2 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L444.2 168.8 A230 230 0 0 1 448.1 190.1 Z" fill="#FFFFFF" opacity="0.34"/></svg>
+  <div class="nav">
+    <a class="brand" href="index.html">Mary Nicole Lumanlan</a>
+    <div class="navlinks"><a href="index.html">Home</a><a class="on" href="content-creation.html">Content Creation</a><a href="social-media.html">Social Media</a><a href="paid-ads.html">Paid Ads</a><a href="graphic-design.html">Marketing Creatives</a></div>
+  </div>
+  <div class="hcenter">
+    <div class="eyebrow"><i></i>PORTFOLIO · SKILL PAGE</div>
+    <div class="h1">Content Creation</div>
+    <div class="hsub">Short-form reels, TikTok videos, and brand storytelling across F&amp;B, e-commerce, and service brands.</div>
+  </div>
+  <div class="ticker"><span>★ SHORT-FORM REELS</span><b>★</b><span>TIKTOK &amp; INSTAGRAM</span><b>★</b><span>PRODUCT VIDEOS</span><b>★</b><span>BRAND STORYTELLING</span><b>★</b></div>
+</section>
+
+<section class="jump">
+  <div class="kick"><i></i>Browse by brand<i></i></div>
+  
+  <div class="jstrip">
+    <div class="jrow">
+    <a class="jbtn flip jb-chia" href="#chia-puddies" aria-label="View Chia Puddies work"><span class="flip-inner"><span class="flip-front"><img src="assets/client_chia.png" alt="Chia Puddies logo"><span class="go">↓</span></span><span class="flip-back"><span class="fc-ind">F&amp;B</span><span class="fc-desc">Singapore's first Chia Pudding brand</span><span class="fc-jump">View work ↓</span></span></span></a>
+    <a class="jbtn flip jb-nakoko" href="#nakoko" aria-label="View Nakoko work"><span class="flip-inner"><span class="flip-front"><img src="assets/client_nakoko.png" alt="Nakoko logo"><span class="go">↓</span></span><span class="flip-back"><span class="fc-ind">F&amp;B</span><span class="fc-desc">Soft-serve desserts at Lau Pa Sat</span><span class="fc-jump">View work ↓</span></span></span></a>
+    <a class="jbtn flip jb-butter" href="#butter-studio" aria-label="View Butter Studio work"><span class="flip-inner"><span class="flip-front"><img src="assets/client_butter.png" alt="Butter Studio logo"><span class="go">↓</span></span><span class="flip-back"><span class="fc-ind">F&amp;B</span><span class="fc-desc">Halal-certified, locally made desserts</span><span class="fc-jump">View work ↓</span></span></span></a>
+    <a class="jbtn flip jb-creme" href="#creme-cone" aria-label="View Crème &amp; Cone work"><span class="flip-inner"><span class="flip-front"><img src="assets/client_creme.png" alt="Crème &amp; Cone logo"><span class="go">↓</span></span><span class="flip-back"><span class="fc-ind">F&amp;B</span><span class="fc-desc">Handcrafted gelato brand</span><span class="fc-jump">View work ↓</span></span></span></a>
+    </div>
+    <div class="jrow">
+    <a class="jbtn flip jb-peak" href="#peak360" aria-label="View Peak360 work"><span class="flip-inner"><span class="flip-front"><img src="assets/client_peak360.png" alt="Peak360 logo"><span class="go">↓</span></span><span class="flip-back"><span class="fc-ind">Service</span><span class="fc-desc">Fitness centre</span><span class="fc-jump">View work ↓</span></span></span></a>
+    <a class="jbtn flip jb-strong" href="#strongcore" aria-label="View Strongcore work"><span class="flip-inner"><span class="flip-front"><img src="assets/client_strongcore_jump.png" alt="Strongcore logo"><span class="go">↓</span></span><span class="flip-back"><span class="fc-ind">E-Commerce</span><span class="fc-desc">Home appliances</span><span class="fc-jump">View work ↓</span></span></span></a>
+    <a class="jbtn flip jb-agrader" href="#agrader" aria-label="View AGrader work"><span class="flip-inner"><span class="flip-front"><img src="assets/client_agrader.png" alt="AGrader logo"><span class="go">↓</span></span><span class="flip-back"><span class="fc-ind">Service</span><span class="fc-desc">Learning centre since 2013</span><span class="fc-jump">View work ↓</span></span></span></a>
+    </div>
+  </div>
+  <div class="jnote"><span>Hover any logo to flip for brand info · Click a brand to open its section ↓</span></div>
+</section>
+
+<section class="brandsec b-chia" id="chia-puddies" style="background:#FFF8F0;--accent:#FB5517;--accent2:#FB5517;--ink2:#C2410C;--statbg:#FCE3D2;--statbd:#FB5517;--btn:#FB5517;--btnfg:#18181B;--numbg:#FB5517;--numfg:#18181B"><div class="bgrid"><div class="info"><div class="meta"><span class="num">01</span><span class="ind">F&amp;B</span></div><div class="logo "><img src="assets/client_chia.png" alt="Chia Puddies logo"></div><p class="desc">Chia Puddies is the first chia pudding brand to launch in Singapore, opening in February. I worked with them from February to early June on their marketing, helping to grow their audience and strengthen their brand presence online.</p><div class="actions"><a class="see" href="gallery.html?brand=chia">See More <span><svg class="ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></a><div class="handles"><div class="handle"><img src="assets/hi_instagram-new.png" alt="Instagram">@chiapuddies.sg</div><div class="handle"><img src="assets/hi_tiktok.png" alt="TikTok">@chiapuddies.sg</div></div></div></div><div class="visuals"><div class="gridshot" style="width:290px;height:508px"><img src="assets/chia_grid.png" alt="Chia Puddies Instagram grid"></div><div class="ph"><div class="phonevid" data-phone><video autoplay muted loop playsinline preload="metadata" poster="assets/videos/chia/v14044g50000cvmhghnog65tk2kb0ap0.jpg" aria-label="Chia Puddies reel"><source src="__cursor/assets/videos/chia/v14044g50000cvmhghnog65tk2kb0ap0.mp4" type="video/mp4"></video><div class="pvctrl"><button class="pvbtn pvplay" type="button" aria-label="Pause video"><svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6.5v11l9-5.5z" fill="#18181B"/></svg><svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6h3.4v12H7zm6.6 0H17v12h-3.4z" fill="#18181B"/></svg></button><button class="pvbtn pvmute" type="button" aria-label="Unmute video"><svg class="ico-muted" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="m16 10 4 4m0-4-4 4"/></svg><svg class="ico-sound" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="M16 9.5a4 4 0 0 1 0 5"/><path d="M18.5 7.5a7 7 0 0 1 0 9"/></svg></button></div></div><div class="vstats"><div class="stat"><div class="v">205K+</div><div class="l">Instagram<br>Views</div></div><div class="stat"><div class="v">53.7K+</div><div class="l">TikTok<br>Views</div></div></div><div class="vnote">This video's growth is purely organic with no boost.</div></div></div></div></section>
+<section class="brandsec b-nakoko" id="nakoko" style="background:#F4EFFA;--accent:#5C2A87;--accent2:#5C2A87;--ink2:#5C2A87;--statbg:#E7DDF4;--statbd:#5C2A87;--btn:#5C2A87;--btnfg:#fff;--numbg:#5C2A87;--numfg:#fff"><div class="bgrid rev"><div class="visuals" style="gap:22px"><div class="ph sm"><div class="phonevid sm" data-phone><video autoplay muted loop playsinline preload="metadata" poster="assets/videos/nakoko/v14044g50000d01jpb7og65q8t8nlq00.jpg" aria-label="Nakoko TikTok reel"><source src="__cursor/assets/videos/nakoko/v14044g50000d01jpb7og65q8t8nlq00.mp4" type="video/mp4"></video><div class="pvctrl"><button class="pvbtn pvplay" type="button" aria-label="Pause video"><svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6.5v11l9-5.5z" fill="#18181B"/></svg><svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6h3.4v12H7zm6.6 0H17v12h-3.4z" fill="#18181B"/></svg></button><button class="pvbtn pvmute" type="button" aria-label="Unmute video"><svg class="ico-muted" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="m16 10 4 4m0-4-4 4"/></svg><svg class="ico-sound" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="M16 9.5a4 4 0 0 1 0 5"/><path d="M18.5 7.5a7 7 0 0 1 0 9"/></svg></button></div></div><div class="cap"><div class="v">126.3K</div><div class="l">Views on TikTok</div><div class="vnote">This video's growth is purely organic with no boost.</div></div></div><div class="ph sm"><div class="phonevid sm" data-phone><video autoplay muted loop playsinline preload="metadata" poster="assets/videos/nakoko/v14044g50000cvv3opfog65q4jo4rla0.jpg" aria-label="Nakoko Instagram reel"><source src="__cursor/assets/videos/nakoko/v14044g50000cvv3opfog65q4jo4rla0.mp4" type="video/mp4"></video><div class="pvctrl"><button class="pvbtn pvplay" type="button" aria-label="Pause video"><svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6.5v11l9-5.5z" fill="#18181B"/></svg><svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6h3.4v12H7zm6.6 0H17v12h-3.4z" fill="#18181B"/></svg></button><button class="pvbtn pvmute" type="button" aria-label="Unmute video"><svg class="ico-muted" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="m16 10 4 4m0-4-4 4"/></svg><svg class="ico-sound" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="M16 9.5a4 4 0 0 1 0 5"/><path d="M18.5 7.5a7 7 0 0 1 0 9"/></svg></button></div></div><div class="cap"><div class="v">61.1K</div><div class="l">Views on Instagram</div><div class="vnote">$0.04 Cost Per Click</div></div></div><div class="gridshot nakoko-grid"><img src="assets/nakoko_grid.png" alt="Nakoko Instagram grid"></div></div><div class="info"><div class="meta"><span class="num">02</span><span class="ind">F&amp;B</span></div><div class="logo "><img src="assets/client_nakoko.png" alt="Nakoko logo"></div><p class="desc">Nakoko is a newly opened açaí brand located at Lau Pa Sat. Launching in late 2024, they were looking to build their audience and establish a presence in the competitive dessert scene.</p><div class="actions"><a class="see" href="gallery.html?brand=nakoko">See More <span><svg class="ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></a><div class="handles"><div class="handle"><img src="assets/hi_instagram-new.png" alt="Instagram">@nakoko.sg</div><div class="handle"><img src="assets/hi_tiktok.png" alt="TikTok">@nakoko.sg</div></div></div></div></div></section>
+<section class="brandsec b-butter" id="butter-studio" style="background:#FFF8D6;--accent:#FCD727;--accent2:#18181B;--ink2:#18181B;--statbg:#FFFFFF;--statbd:#18181B;--btn:#FCD727;--btnfg:#18181B;--numbg:#FCD727;--numfg:#18181B"><div class="bgrid"><div class="info"><div class="info-top"><div class="meta"><span class="num">03</span><span class="ind">F&amp;B</span></div><div class="logo"><img src="assets/client_butter.png" alt="Butter Studio logo"></div><p class="desc">Butter Studio is an established homegrown cake and cupcake brand since 2012.</p></div><div class="actions"><a class="see" href="gallery.html?brand=butter">See More <span><svg class="ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></a><div class="handles"><div class="handle"><img src="assets/hi_instagram-new.png" alt="Instagram">@butterstudio</div><div class="handle"><img src="assets/hi_tiktok.png" alt="TikTok">@butter.studio</div></div></div></div><div class="visuals"><div class="ph"><div class="phonevid" data-phone><video autoplay muted loop playsinline preload="metadata" poster="assets/videos/butter/butter-studio-2.jpg" aria-label="Butter Studio reel"><source src="__cursor/assets/videos/butter/butter-studio-2.mp4" type="video/mp4"></video><div class="pvctrl"><button class="pvbtn pvplay" type="button" aria-label="Pause video"><svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6.5v11l9-5.5z" fill="#18181B"/></svg><svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6h3.4v12H7zm6.6 0H17v12h-3.4z" fill="#18181B"/></svg></button><button class="pvbtn pvmute" type="button" aria-label="Unmute video"><svg class="ico-muted" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="m16 10 4 4m0-4-4 4"/></svg><svg class="ico-sound" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="M16 9.5a4 4 0 0 1 0 5"/><path d="M18.5 7.5a7 7 0 0 1 0 9"/></svg></button></div></div><div class="vstats"><div class="stat"><div class="v">26.6K</div><div class="l">Instagram<br>Views</div></div><div class="stat"><div class="v">54.1K</div><div class="l">TikTok<br>Views</div></div></div><div class="vnote">This video's growth is purely organic with no boost.</div></div><div class="gridshot" style="width:318px;height:461px"><img src="assets/butter_grid.png" alt="Butter Studio Instagram grid"></div></div></div></section>
+<section class="brandsec b-creme" id="creme-cone" style="background:#FFF1F3;--accent:#F77279;--accent2:#F77279;--ink2:#C43D4A;--statbg:#FBDDE2;--statbd:#F77279;--btn:#F77279;--btnfg:#18181B;--numbg:#F77279;--numfg:#18181B"><div class="bgrid rev"><div class="visuals" style="gap:54px"><div class="ph"><div class="phonevid" data-phone><video autoplay muted loop playsinline preload="metadata" poster="assets/videos/creme/creme-and-cone.jpg" aria-label="Crème and Cone reel"><source src="__cursor/assets/videos/creme/creme-and-cone.mp4" type="video/mp4"></video><div class="pvctrl"><button class="pvbtn pvplay" type="button" aria-label="Pause video"><svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6.5v11l9-5.5z" fill="#18181B"/></svg><svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6h3.4v12H7zm6.6 0H17v12h-3.4z" fill="#18181B"/></svg></button><button class="pvbtn pvmute" type="button" aria-label="Unmute video"><svg class="ico-muted" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="m16 10 4 4m0-4-4 4"/></svg><svg class="ico-sound" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="M16 9.5a4 4 0 0 1 0 5"/><path d="M18.5 7.5a7 7 0 0 1 0 9"/></svg></button></div></div><div class="cap"><div class="v">51.8K</div><div class="l">Views on TikTok</div><div class="vnote">This video's growth is purely organic with no boost.</div></div></div><div class="ph"><div class="phonevid" data-phone><video autoplay muted loop playsinline preload="metadata" poster="assets/videos/creme/creme-and-cone-2.jpg" aria-label="Crème and Cone second reel"><source src="__cursor/assets/videos/creme/creme-and-cone-2.mp4" type="video/mp4"></video><div class="pvctrl"><button class="pvbtn pvplay" type="button" aria-label="Pause video"><svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6.5v11l9-5.5z" fill="#18181B"/></svg><svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6h3.4v12H7zm6.6 0H17v12h-3.4z" fill="#18181B"/></svg></button><button class="pvbtn pvmute" type="button" aria-label="Unmute video"><svg class="ico-muted" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="m16 10 4 4m0-4-4 4"/></svg><svg class="ico-sound" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="M16 9.5a4 4 0 0 1 0 5"/><path d="M18.5 7.5a7 7 0 0 1 0 9"/></svg></button></div></div><div class="cap"><div class="v">20.3K</div><div class="l">Views on TikTok</div><div class="vnote">This video's growth is purely organic with no boost.</div></div></div></div><div class="info"><div class="meta"><span class="num">04</span><span class="ind">F&amp;B</span></div><div class="logo "><img src="assets/client_creme.png" alt="Crème and Cone logo"></div><p class="desc">Crème &amp; Cone is a local gelato brand aiming to build a stronger online presence. Through consistent posting and optimized short-form content, we grew their organic reach across social.</p><div class="actions"><a class="see" href="gallery.html?brand=creme">See More <span><svg class="ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></a><div class="handles"><div class="handle"><img src="assets/hi_instagram-new.png" alt="Instagram">@creme_and_cone</div><div class="handle"><img src="assets/hi_tiktok.png" alt="TikTok">@creme_and_cone</div></div></div></div></div></section>
+<section class="brandsec b-peak" id="peak360" style="background:#F1F2FD;--accent:#6032EF;--accent2:#6032EF;--ink2:#6032EF;--statbg:#E1E2FA;--statbd:#6032EF;--btn:#6032EF;--btnfg:#fff;--numbg:#6032EF;--numfg:#fff"><div class="bgrid"><div class="info"><div class="meta"><span class="num">05</span><span class="ind">Service</span></div><div class="logo "><img src="assets/client_peak360.png" alt="Peak360 logo"></div><p class="desc">Peak360 is a local gym I first worked with through a marketing campaign collaboration with Chia Puddies. Their marketing account was then handed over to me for a one-month campaign, where I focused on building awareness and strengthening their digital presence.</p><div class="actions"><a class="see" href="gallery.html?brand=peak360">See More <span><svg class="ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></a><div class="handles"><div class="handle"><img src="assets/hi_instagram-new.png" alt="Instagram">@peak360_fitness_sg</div><div class="handle"><img src="assets/hi_tiktok.png" alt="TikTok">@peak360_fitness_sg</div></div></div></div><div class="visuals" style="gap:30px;align-items:flex-start"><div class="ba"><div class="gridshot" style="width:300px;height:524px"><img src="assets/peak_before.png" alt="Peak360 Instagram before"></div><div class="balab">BEFORE</div></div><div class="ba"><div class="gridshot" style="width:300px;height:524px"><img src="assets/peak_after.png" alt="Peak360 Instagram after"></div><div class="balab">AFTER</div></div></div></div></section>
+<section class="brandsec b-strong" id="strongcore" style="background:#EEF2F7;--accent:#132238;--accent2:#D4A44C;--ink2:#132238;--statbg:#FFFFFF;--statbd:#132238;--btn:#132238;--btnfg:#D4A44C;--numbg:#132238;--numfg:#D4A44C"><div class="bgrid rev"><div class="visuals" style="gap:36px"><div class="ph"><div class="phonevid" data-phone><video autoplay muted loop playsinline preload="metadata" poster="assets/videos/strongcore/right-pov-u-found-a-kettle-under-40.jpg" aria-label="Strongcore kettle reel"><source src="__cursor/assets/videos/strongcore/right-pov-u-found-a-kettle-under-40.mp4" type="video/mp4"></video><div class="pvctrl"><button class="pvbtn pvplay" type="button" aria-label="Pause video"><svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6.5v11l9-5.5z" fill="#18181B"/></svg><svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6h3.4v12H7zm6.6 0H17v12h-3.4z" fill="#18181B"/></svg></button><button class="pvbtn pvmute" type="button" aria-label="Unmute video"><svg class="ico-muted" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="m16 10 4 4m0-4-4 4"/></svg><svg class="ico-sound" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="M16 9.5a4 4 0 0 1 0 5"/><path d="M18.5 7.5a7 7 0 0 1 0 9"/></svg></button></div></div><div class="cap"><div class="v">$1.75</div><div class="l">Cost Per Order</div></div></div><div class="ph"><div class="phonevid" data-phone><video autoplay muted loop playsinline preload="metadata" poster="assets/videos/strongcore/you-need-this-suitcase.jpg" aria-label="Strongcore Brisk reel"><source src="__cursor/assets/videos/strongcore/you-need-this-suitcase.mp4" type="video/mp4"></video><div class="pvctrl"><button class="pvbtn pvplay" type="button" aria-label="Pause video"><svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6.5v11l9-5.5z" fill="#18181B"/></svg><svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6h3.4v12H7zm6.6 0H17v12h-3.4z" fill="#18181B"/></svg></button><button class="pvbtn pvmute" type="button" aria-label="Unmute video"><svg class="ico-muted" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="m16 10 4 4m0-4-4 4"/></svg><svg class="ico-sound" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="M16 9.5a4 4 0 0 1 0 5"/><path d="M18.5 7.5a7 7 0 0 1 0 9"/></svg></button></div></div><div class="cap"><div class="v">40.7K</div><div class="l">Views on TikTok</div></div></div></div><div class="info"><div class="meta"><span class="num">06</span><span class="ind">E&#8209;Commerce</span></div><div class="logo sq"><img src="assets/client_strongcore.png" alt="Strongcore logo"></div><p class="desc">An e-commerce brand selling home appliances — including air purifiers and top-rated vacuums in TikTok Shop.</p><div class="actions"><a class="see" href="gallery.html?brand=strongcore">See More <span><svg class="ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></a><div class="handles"><div class="handle"><img src="assets/hi_instagram-new.png" alt="Instagram">@strongcore.sg</div><div class="handle"><img src="assets/hi_tiktok.png" alt="TikTok">@strongcore.sg</div><div class="web">strongcore.sg</div></div></div></div></div></section>
+<section class="brandsec b-agrader" id="agrader" style="background:#EEF6FC;--accent:#F85736;--accent2:#C93338;--ink2:#C2410C;--statbg:#FFFFFF;--statbd:#F85736;--btn:#F85736;--btnfg:#18181B;--numbg:#F85736;--numfg:#18181B"><div class="bgrid"><div class="info"><div class="meta"><span class="num">07</span><span class="ind">Service</span></div><div class="logo "><img src="assets/client_agrader.png" alt="AGrader logo"></div><p class="desc">An established learning centre in Singapore, trusted by families across Singapore since 2013 with 20 locations islandwide.</p><div class="actions"><a class="see" href="gallery.html?brand=agrader">See More <span><svg class="ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></a><div class="handles"><div class="handle"><img src="assets/hi_instagram-new.png" alt="Instagram">@agraderlc</div><div class="handle"><img src="assets/hi_tiktok.png" alt="TikTok">@agraderlc</div><div class="web">www.agrader.sg</div></div></div></div><div class="visuals" style="gap:26px;align-items:flex-start"><div class="yt"><div class="gridshot" style="width:470px;height:259px"><img src="assets/agrader_yt.png" alt="AGrader YouTube recruitment videos"></div><div class="ytcap">AY2027<br>Recruitment Videos</div></div><div class="ph"><div class="phonevid" data-phone><video autoplay muted loop playsinline preload="metadata" poster="assets/videos/agrader/everloop-app.jpg" aria-label="AGrader app reel"><source src="__cursor/assets/videos/agrader/everloop-app.mp4" type="video/mp4"></video><div class="pvctrl"><button class="pvbtn pvplay" type="button" aria-label="Pause video"><svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6.5v11l9-5.5z" fill="#18181B"/></svg><svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6h3.4v12H7zm6.6 0H17v12h-3.4z" fill="#18181B"/></svg></button><button class="pvbtn pvmute" type="button" aria-label="Unmute video"><svg class="ico-muted" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="m16 10 4 4m0-4-4 4"/></svg><svg class="ico-sound" viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="M16 9.5a4 4 0 0 1 0 5"/><path d="M18.5 7.5a7 7 0 0 1 0 9"/></svg></button></div></div></div></div></div></section>
+
+<section class="sk">
+  <div class="kick"><i></i>Tools behind the content<i></i></div>
+  <div class="h2">Skills &amp; Tools Used</div>
+  <div class="skcard">
+    <div class="tool"><div class="tico"><img src="assets/si_openai.png" alt="Codex"></div><span>Codex</span></div>
+    <div class="tool"><div class="tico"><img src="assets/si_claude.png" alt="Claude"></div><span>Claude</span></div>
+    <div class="tool"><div class="tico"><img class="capcut" src="assets/tool_capcut_clean.png" alt="CapCut"></div></div>
+    <div class="tool"><div class="tico"><img class="higgs" src="assets/logo_higgsfield.png" alt="Higgsfield AI"></div><span>Higgsfield AI</span></div>
+    <div class="tool"><div class="tico"><img class="eleven" src="assets/logo_elevenlabs.svg" alt="ElevenLabs"></div><span>ElevenLabs</span></div>
+  </div>
+</section>
+
+<footer>
+  <div class="frow">
+    <div><div class="fname">Mary Nicole Lumanlan</div><div class="frole">Digital Marketing &amp; E-Commerce Specialist · Singapore</div></div>
+    <div class="fcontact"><a href="mailto:Lumanlan.marynicole@gmail.com">Lumanlan.marynicole@gmail.com</a><a href="https://wa.me/6587904486" target="_blank" rel="noopener noreferrer">WhatsApp: +65 8790 4486</a></div>
+  </div>
+  <div class="fnav"><div class="links"><a href="index.html">Home</a><a class="on" href="content-creation.html">Content Creation</a><a href="social-media.html">Social Media</a><a href="paid-ads.html">Paid Ads</a><a href="graphic-design.html">Marketing Creatives</a></div><div>★ Let's work together ★</div></div>
+</footer>
+<script src="js/site.js"></script>
+<script src="js/phone-videos.js"></script>
+</body></html>

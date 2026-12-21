@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="color-scheme" content="light">
+<style>html, body { background-color: #FFFDF7; color-scheme: light; }</style>
+<script src="assets/page-transitions.js"></script>
+<meta charset="utf-8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Media — Mary Nicole Lumanlan</title>
+<meta name="description" content="Mary Nicole Lumanlan — Digital Marketing &amp; E-Commerce Specialist portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rowdies:wght@400;700&display=swap" rel="stylesheet"><style>
+
+
+
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#111;--lime:#E5F29A;--peach:#FBD8C8;--mint:#D5EFE0;--cream:#FAF6F0;--butter:#FBF2A8;--pink:#FBD1E4;}
+body{width:1366px;background:#fff;font-family:Inter,sans-serif;color:var(--ink);}
+img{display:block}
+section{position:relative}
+
+/* HERO */
+.hero{position:relative;height:470px;overflow:hidden;
+ background:
+  radial-gradient(55% 80% at 6% 18%, #FAD1E6 0%, rgba(250,209,230,0) 70%),
+  radial-gradient(55% 90% at 52% 62%, #FFE0C8 0%, rgba(255,224,200,0) 70%),
+  radial-gradient(55% 90% at 96% 28%, #FBF2A8 0%, rgba(251,242,168,0) 75%),
+  linear-gradient(120deg,#FAD1E6 0%,#FFE0C8 50%,#FBF2A8 100%);}
+.sun{position:absolute;pointer-events:none}
+.nav{position:absolute;top:0;left:0;right:0;height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 72px;z-index:3}
+.brand{display:flex;align-items:center;gap:12px;font-family:Rowdies;font-size:22px}
+.brand .dot{width:34px;height:34px;border-radius:50%;background:#111;color:#FBF2A8;display:flex;align-items:center;justify-content:center;font-size:15px;letter-spacing:-.5px}
+.navlinks{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.72);border:2px solid #111;border-radius:999px;padding:6px 8px;box-shadow:4px 4px 0 #111}
+.navlinks a{font-size:14.5px;font-weight:650;padding:7px 15px;border-radius:999px;color:#111;text-decoration:none}
+.navlinks a.on{background:#111;color:#fff}
+.hcenter{position:absolute;left:0;right:0;top:150px;text-align:center;z-index:2;padding:0 80px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;background:#fff;border-radius:999px;padding:9px 20px;font-weight:800;font-size:13px;letter-spacing:2.2px;border:2px solid #111;box-shadow:3px 3px 0 #111}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:#E8745A;display:inline-block}
+.h1{font-family:Rowdies;font-weight:700;font-size:104px;line-height:.98;margin-top:24px;letter-spacing:-1.5px}
+.hsub{margin:20px auto 0;font-family:Rowdies;font-weight:400;font-size:24px;line-height:1.3;white-space:nowrap}
+.ticker{position:absolute;left:0;right:0;bottom:0;height:56px;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;white-space:nowrap;font-family:Rowdies;font-weight:400;font-size:18px;letter-spacing:2.4px;z-index:4}
+.ticker span{padding:0 26px}
+.ticker b{color:#E5F29A;font-weight:400;padding:0 4px}
+
+/* JUMP */
+.jump{background:var(--lime);padding:64px 72px 72px;text-align:center}
+.kick{display:inline-flex;align-items:center;gap:12px;font-size:14px;font-weight:800;letter-spacing:2.6px;text-transform:uppercase}
+.kick i{width:28px;height:3px;background:#111;display:inline-block;border-radius:2px}
+.jhelp{margin-top:12px;font-size:16px;font-weight:550;color:#222}
+.jgrid{margin-top:36px;display:flex;flex-direction:column;gap:22px;align-items:center}
+.jrow{display:flex;gap:22px;justify-content:center}
+.jpill{width:280px;height:124px;background:#fff;border:2.5px solid #111;border-radius:22px;box-shadow:5px 5px 0 #111;display:flex;align-items:center;justify-content:center;position:relative;padding:14px 40px 14px 22px}
+.jpill img{max-width:100%;max-height:94px;object-fit:contain}
+.jpill .go{position:absolute;right:11px;bottom:11px;width:26px;height:26px;border-radius:50%;background:#111;color:#fff;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center}
+
+/* BRANDS */
+.brandsec{padding:76px 72px 84px}
+.bgrid{display:grid;grid-template-columns:470px 1fr;gap:56px;align-items:center}
+.bgrid.rev{grid-template-columns:1fr 470px}
+.info{display:flex;flex-direction:column;align-items:flex-start}
+.meta{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.num{font-family:Rowdies;font-size:16px;background:#111;color:#fff;border-radius:999px;padding:4px 13px;letter-spacing:.5px}
+.ind{font-size:12.5px;font-weight:800;letter-spacing:2px;text-transform:uppercase;border:2px solid #111;border-radius:999px;padding:5px 13px;background:#fff}
+.logo{height:118px;display:flex;align-items:center}
+.logo img{max-height:118px;max-width:330px;object-fit:contain}
+.logo.sq img{max-height:124px}
+.desc{margin-top:24px;font-size:18.5px;line-height:1.62;font-weight:470;color:#1d1d1d;max-width:460px}
+.stats{display:flex;gap:16px;margin-top:28px;flex-wrap:wrap}
+.stat{background:#fff;border:2.5px solid #111;border-radius:18px;box-shadow:4px 4px 0 #111;padding:14px 20px 13px;min-width:150px;text-align:center}
+.stat .v{font-family:Rowdies;font-weight:700;font-size:40px;line-height:1}
+.stat .l{margin-top:7px;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;line-height:1.35}
+.note{margin-top:16px;font-size:13.5px;font-style:italic;font-weight:550;color:#333}
+.actions{display:flex;align-items:center;gap:22px;margin-top:30px;flex-wrap:wrap}
+.see{display:inline-flex;align-items:center;gap:10px;background:#111;color:#fff;border:2.5px solid #111;border-radius:999px;padding:13px 28px;font-family:Rowdies;font-weight:400;font-size:18px;letter-spacing:.6px;box-shadow:5px 5px 0 rgba(17,17,17,.28)}
+.see span{color:#FBF2A8}
+.handles{display:flex;flex-direction:column;gap:7px}
+.handle{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:700}
+.handle img{width:22px;height:22px;object-fit:contain}
+.web{font-size:15px;font-weight:700;text-decoration:underline;text-underline-offset:3px;color:#1d3fd1}
+
+.visuals{display:flex;justify-content:center;align-items:flex-end;gap:30px}
+.ph{display:flex;flex-direction:column;align-items:center}
+.ph img{height:470px;width:auto;filter:drop-shadow(7px 7px 0 rgba(17,17,17,.9))}
+.ph.sm img{height:440px}
+.cap{margin-top:18px;text-align:center}
+.cap .v{font-family:Rowdies;font-weight:700;font-size:42px;line-height:1}
+.cap .l{margin-top:7px;font-size:12.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;line-height:1.35}
+.gridshot{border:2.5px solid #111;border-radius:14px;box-shadow:7px 7px 0 #111;overflow:hidden;background:#fff}
+.gridshot img{width:100%;height:100%;object-fit:cover}
+.yt{display:flex;flex-direction:column;align-items:center}
+.ytcap{margin-top:18px;font-family:Rowdies;font-weight:700;font-size:27px;line-height:1.15;text-align:center}
+.ba{display:flex;flex-direction:column;align-items:center}
+.balab{margin-top:14px;font-family:Rowdies;font-weight:400;font-size:17px;letter-spacing:2.4px;border:2px solid #111;border-radius:999px;padding:5px 18px;background:#fff}
+
+/* SKILLS */
+.sk{background:var(--lime);padding:70px 72px 78px;text-align:center}
+.h2{font-family:Rowdies;font-weight:700;font-size:58px;line-height:1.02;letter-spacing:-.5px;margin-top:14px}
+.skcard{margin:44px auto 0;width:860px;background:#fff;border:2.5px solid #111;border-radius:26px;box-shadow:7px 7px 0 #111;padding:30px 40px 32px;display:flex;justify-content:space-around;align-items:flex-start}
+.tool{display:flex;flex-direction:column;align-items:center;gap:12px;width:220px}
+.tico{height:76px;display:flex;align-items:center;justify-content:center}
+.tico img{max-height:70px;max-width:80px;object-fit:contain}
+.tico img.wide{max-width:190px;max-height:64px}
+.tool span{font-size:17px;font-weight:750}
+
+/* FOOTER */
+footer{background:#111;color:#fff;padding:46px 72px 40px}
+.frow{display:flex;justify-content:space-between;align-items:center}
+.fname{font-family:Rowdies;font-size:34px;color:#FBF2A8}
+.frole{margin-top:6px;font-size:15px;font-weight:500;color:#ddd}
+.fcontact{display:flex;flex-direction:column;gap:8px;font-size:16px;font-weight:600;text-align:right}
+.fnav{margin-top:30px;padding-top:22px;border-top:1px solid #444;display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600;color:#ddd}
+.fnav .links{display:flex;gap:26px}
+.fnav .links span{color:#fff}
+
+
+/* PLATFORMS */
+.h1{font-size:92px}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:2.4px;text-transform:uppercase}
+.kick i{width:26px;height:3px;background:#111;display:inline-block;border-radius:2px}
+.plat{background:var(--lime);padding:72px 72px 84px;text-align:center}
+.pgrid{margin-top:48px;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;text-align:center}
+.pcard{background:#fff;border:2.5px solid #111;border-radius:26px;box-shadow:7px 7px 0 #111;padding:34px 22px 32px;display:flex;flex-direction:column;align-items:center}
+.pico{width:104px;height:104px;border-radius:50%;border:2.5px solid #111;display:flex;align-items:center;justify-content:center}
+.pcard:nth-child(1) .pico{background:#FBD1E4} .pcard:nth-child(2) .pico{background:#D5EFE0} .pcard:nth-child(3) .pico{background:#FBF2A8} .pcard:nth-child(4) .pico{background:#FBD8C8}
+.pico img{max-width:62px;max-height:62px;object-fit:contain}
+.pcard h3{font-family:Rowdies;font-weight:700;font-size:28px;margin-top:22px}
+.pcard p{margin-top:10px;font-size:16px;line-height:1.5;font-weight:500;color:#333}
+
+/* WORKFLOW */
+.flow{background:var(--cream);padding:76px 72px 88px;text-align:center}
+.fsteps{margin-top:50px;display:flex;flex-direction:column;gap:0;text-align:left}
+.step{display:flex;align-items:center;gap:30px;background:#fff;border:2.5px solid #111;border-radius:26px;box-shadow:7px 7px 0 #111;padding:26px 34px 26px 28px;min-height:150px}
+.snum{flex:none;width:84px;height:84px;border-radius:50%;border:2.5px solid #111;display:flex;align-items:center;justify-content:center;font-family:Rowdies;font-weight:700;font-size:32px;box-shadow:4px 4px 0 #111}
+.step:nth-child(1) .snum{background:var(--lime)} .step:nth-child(3) .snum{background:var(--peach)} .step:nth-child(5) .snum{background:var(--mint)} .step:nth-child(7) .snum{background:var(--butter)}
+.stext{flex:1}
+.stext h3{font-family:Rowdies;font-weight:700;font-size:27px;line-height:1.15}
+.stext h3 span{font-family:Inter;font-weight:800;font-size:14px;letter-spacing:1.2px;text-transform:uppercase;border:2px solid #111;border-radius:999px;padding:4px 12px;margin-left:12px;vertical-align:middle;background:#fff;white-space:nowrap}
+.stext p{margin-top:10px;font-size:16.5px;line-height:1.55;font-weight:450;color:#222;max-width:720px}
+.slogo{flex:none;width:250px;display:flex;justify-content:center;align-items:center;gap:22px;border-left:2px dashed #CFC9C2;padding-left:28px;align-self:stretch}
+.lt{display:flex;flex-direction:column;align-items:center;gap:8px}
+.lt img{max-height:62px;max-width:72px;object-fit:contain}
+.lt img.grok{width:62px;height:62px;max-width:62px;max-height:62px;border-radius:16px;object-fit:cover}
+.lt span{font-size:13.5px;font-weight:750;white-space:nowrap}
+.pilllogo{height:46px;border-radius:999px;border:2px solid #111;display:flex;align-items:center;gap:9px;padding:0 16px 0 12px;font-weight:800;font-size:15px;box-shadow:3px 3px 0 #111;white-space:nowrap;background:#E8EE78}
+.pilllogo img{height:19px}
+.arrow{height:46px;display:flex;align-items:center;justify-content:center;margin-left:60px;width:84px}
+.arrow div{width:40px;height:40px;border-radius:50%;background:#111;color:#FBF2A8;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800}
+
+/* SKILLS 10 */
+.sk{background:var(--peach)}
+.skcard{width:1222px;display:flex;flex-wrap:wrap;justify-content:center;row-gap:34px;column-gap:10px;padding:38px 30px 36px}
+.skcard .tool{width:180px}
+.skcard .tico{height:70px}
+.skcard .tico img.grok{width:62px;height:62px;max-width:62px;max-height:62px;border-radius:16px}
+.grokpill{height:44px;border-radius:999px;border:2px solid #111;display:flex;align-items:center;gap:8px;padding:0 14px 0 11px;font-weight:800;font-size:14px;box-shadow:3px 3px 0 #111;white-space:nowrap;background:#E8EE78}
+.grokpill img{height:18px}
+
+/* Platforms: logos stand alone, no circle */
+.pico{width:auto;height:84px;border:none;border-radius:0;background:none!important}
+.pico img{max-width:120px;max-height:84px;height:84px;width:auto}
+</style>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<section class="hero">
+  <svg class="sun" style="left:-150px;top:-170px" width="440" height="440" viewBox="0 0 440 440"><path d="M220 220 L450.0 220.0 A230 230 0 0 1 449.0 241.6 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L444.2 271.2 A230 230 0 0 1 438.4 292.1 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L427.2 319.8 A230 230 0 0 1 416.9 338.9 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L399.8 363.4 A230 230 0 0 1 385.5 379.7 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L363.4 399.8 A230 230 0 0 1 345.8 412.5 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L319.8 427.2 A230 230 0 0 1 299.8 435.7 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L271.2 444.2 A230 230 0 0 1 249.9 448.1 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L220.0 450.0 A230 230 0 0 1 198.4 449.0 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L168.8 444.2 A230 230 0 0 1 147.9 438.4 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L120.2 427.2 A230 230 0 0 1 101.1 416.9 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L76.6 399.8 A230 230 0 0 1 60.3 385.5 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L40.2 363.4 A230 230 0 0 1 27.5 345.8 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L12.8 319.8 A230 230 0 0 1 4.3 299.8 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L-4.2 271.2 A230 230 0 0 1 -8.1 249.9 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L-10.0 220.0 A230 230 0 0 1 -9.0 198.4 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L-4.2 168.8 A230 230 0 0 1 1.6 147.9 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L12.8 120.2 A230 230 0 0 1 23.1 101.1 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L40.2 76.6 A230 230 0 0 1 54.5 60.3 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L76.6 40.2 A230 230 0 0 1 94.2 27.5 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L120.2 12.8 A230 230 0 0 1 140.2 4.3 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L168.8 -4.2 A230 230 0 0 1 190.1 -8.1 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L220.0 -10.0 A230 230 0 0 1 241.6 -9.0 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L271.2 -4.2 A230 230 0 0 1 292.1 1.6 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L319.8 12.8 A230 230 0 0 1 338.9 23.1 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L363.4 40.2 A230 230 0 0 1 379.7 54.5 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L399.8 76.6 A230 230 0 0 1 412.5 94.2 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L427.2 120.2 A230 230 0 0 1 435.7 140.2 Z" fill="#FFFFFF" opacity="0.38"/><path d="M220 220 L444.2 168.8 A230 230 0 0 1 448.1 190.1 Z" fill="#FFFFFF" opacity="0.38"/></svg>
+  <svg class="sun" style="right:-170px;bottom:-120px" width="460" height="460" viewBox="0 0 440 440"><path d="M220 220 L450.0 220.0 A230 230 0 0 1 449.0 241.6 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L444.2 271.2 A230 230 0 0 1 438.4 292.1 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L427.2 319.8 A230 230 0 0 1 416.9 338.9 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L399.8 363.4 A230 230 0 0 1 385.5 379.7 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L363.4 399.8 A230 230 0 0 1 345.8 412.5 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L319.8 427.2 A230 230 0 0 1 299.8 435.7 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L271.2 444.2 A230 230 0 0 1 249.9 448.1 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L220.0 450.0 A230 230 0 0 1 198.4 449.0 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L168.8 444.2 A230 230 0 0 1 147.9 438.4 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L120.2 427.2 A230 230 0 0 1 101.1 416.9 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L76.6 399.8 A230 230 0 0 1 60.3 385.5 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L40.2 363.4 A230 230 0 0 1 27.5 345.8 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L12.8 319.8 A230 230 0 0 1 4.3 299.8 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L-4.2 271.2 A230 230 0 0 1 -8.1 249.9 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L-10.0 220.0 A230 230 0 0 1 -9.0 198.4 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L-4.2 168.8 A230 230 0 0 1 1.6 147.9 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L12.8 120.2 A230 230 0 0 1 23.1 101.1 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L40.2 76.6 A230 230 0 0 1 54.5 60.3 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L76.6 40.2 A230 230 0 0 1 94.2 27.5 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L120.2 12.8 A230 230 0 0 1 140.2 4.3 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L168.8 -4.2 A230 230 0 0 1 190.1 -8.1 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L220.0 -10.0 A230 230 0 0 1 241.6 -9.0 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L271.2 -4.2 A230 230 0 0 1 292.1 1.6 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L319.8 12.8 A230 230 0 0 1 338.9 23.1 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L363.4 40.2 A230 230 0 0 1 379.7 54.5 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L399.8 76.6 A230 230 0 0 1 412.5 94.2 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L427.2 120.2 A230 230 0 0 1 435.7 140.2 Z" fill="#FFFFFF" opacity="0.34"/><path d="M220 220 L444.2 168.8 A230 230 0 0 1 448.1 190.1 Z" fill="#FFFFFF" opacity="0.34"/></svg>
+  <div class="nav">
+    <a class="brand" href="index.html">Mary Nicole Lumanlan</a>
+    <div class="navlinks"><a href="index.html">Home</a><a href="content-creation.html">Content Creation</a><a class="on" href="social-media.html">Social Media</a><a href="paid-ads.html">Paid Ads</a><a href="graphic-design.html">Marketing Creatives</a></div>
+  </div>
+  <div class="hcenter">
+    <div class="eyebrow"><i></i>PORTFOLIO · SKILL PAGE</div>
+    <div class="h1">Social Media Management</div>
+    <div class="hsub">Multi-platform publishing, automated scheduling, weekly QA checks, and bio-link conversion.</div>
+  </div>
+  <div class="ticker"><span>★ INSTAGRAM</span><b>★</b><span>TIKTOK</span><b>★</b><span>YOUTUBE</span><b>★</b><span>SHOPEE VIDEOS</span><b>★</b><span>AUTOMATED OPS</span><b>★</b></div>
+</section>
+
+<section class="plat">
+  <div class="kick"><i></i>Where I publish<i></i></div>
+  <div class="h2">Platforms I Manage</div>
+  <div class="pgrid"><div class="pcard"><div class="pico"><img src="assets/hi_instagram-new.png" alt="Instagram"></div><h3>Instagram</h3><p>Reels, feed grids &amp; organic community growth</p></div><div class="pcard"><div class="pico"><img src="assets/hi_facebook.png" alt="Facebook"></div><h3>Facebook</h3><p>Page posts, Reels &amp; community updates</p></div><div class="pcard"><div class="pico"><img src="assets/hi_tiktok.png" alt="TikTok"></div><h3>TikTok</h3><p>Short-form hooks, trends &amp; TikTok Shop content</p></div><div class="pcard"><div class="pico"><img class="wide" src="assets/logo_youtube.svg" alt="YouTube"></div><h3>YouTube</h3><p>Shorts &amp; brand video publishing</p></div><div class="pcard"><div class="pico"><img src="assets/hi_shopee.png" alt="Shopee"></div><h3>Shopee</h3><p>Shopee Videos &amp; product discovery content</p></div></div>
+</section>
+
+<section class="flow">
+  <div class="kick"><i></i>How I streamline social media ops<i></i></div>
+  <div class="h2">Streamlined Publishing &amp; Ops</div>
+  <div class="fsteps">
+<div class="step"><div class="snum">01</div><div class="stext"><h3>Multi-Platform Scheduling<span>Later</span></h3><p>Schedule and queue posts consistently across Instagram and Facebook using Later.</p></div><div class="slogo"><div class="lt"><img class="" src="assets/later_big.png" alt="Later"><span>Later</span></div></div></div>
+<div class="arrow"><div>↓</div></div>
+<div class="step"><div class="snum">02</div><div class="stext"><h3>Custom Scheduling Skill<span>Codex + Monday.com</span></h3><p>Built a custom Codex skill that schedules Instagram and Facebook videos through Later, and publishes TikTok, YouTube, and Shopee videos directly. It also updates publishing task statuses on Monday.com.</p></div><div class="slogo"><div class="lt"><img class="" src="assets/si_openai.png" alt="Codex"><span>Codex</span></div><div class="lt"><img class="wide" src="assets/logo_monday.svg" alt="Monday.com"><span>Monday.com</span></div></div></div>
+<div class="arrow"><div>↓</div></div>
+<div class="step"><div class="snum">03</div><div class="stext"><h3>Weekly QA &amp; Monthly Calendars<span>Grok Bot + Google Slides</span></h3><p>Scheduled Grok Bot routines run weekly checks to flag cover-page issues or unposted videos and take notes, plus a monthly routine that generates each new Google Slides content calendar automatically.</p></div><div class="slogo"><div class="lt"><img class="grok" src="assets/logo_grok_bot_clean.png" alt="Grok Bot"><span>Grok Bot</span></div><div class="lt"><img class="" src="assets/hi_google-slides.png" alt="Google Slides"><span>Google Slides</span></div></div></div>
+<div class="arrow"><div>↓</div></div>
+<div class="step"><div class="snum">04</div><div class="stext"><h3>Bio-Link Conversion<span>Linktree</span></h3><p>Set up and manage branded Linktree hubs so social viewers can click straight through to the website and product pages to purchase.</p></div><div class="slogo"><div class="lt"><img class="" src="assets/logo_linktree.svg" alt="Linktree"><span>Linktree</span></div></div></div>
+  </div>
+</section>
+
+<section class="email" id="email-marketing">
+  <div class="kick"><i></i>Bonus Skill<i></i></div>
+  <div class="h2">Email Marketing</div>
+  <p class="emaillead">End-to-end Klaviyo campaigns: visual design, copywriting, and campaign publishing.</p>
+  <div class="emailgrid">
+    <div class="emailcopy">
+      <div class="emailbrand"><img src="assets/logo_klaviyo.svg" alt="Klaviyo"></div>
+      <p>Design the email layout, write the copy, and publish the campaign in Klaviyo. Crafting tailored emails for different email lists and audiences to drive community engagement around new launches at Strongcore.</p>
+      <div class="emailcards">
+        <article class="emailcard"><h3>Visual Design</h3><p>Layout, imagery, and brand styling for each campaign email.</p></article>
+        <article class="emailcard"><h3>Copywriting</h3><p>Subject lines and email copy written for the campaign.</p></article>
+        <article class="emailcard"><h3>Campaign Publishing</h3><p>Build, review, and publish the finished campaign in Klaviyo.</p></article>
+      </div>
+    </div>
+    <div class="emailshots">
+      <figure class="emailshot"><img src="assets/strongcore_kettle_email_top.png" alt="Top half of the Strongcore Electric Kettle Series launch email"></figure>
+      <figure class="emailshot"><img src="assets/strongcore_kettle_email_bottom.png" alt="Bottom half of the Strongcore Electric Kettle Series launch email"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sk">
+  <div class="kick"><i></i>My social media toolkit<i></i></div>
+  <div class="h2">Skills &amp; Tools Used</div>
+  <div class="skcard"><div class="tool"><div class="tico"><img src="assets/hi_instagram-new.png" alt="Instagram"></div><span>Instagram</span></div><div class="tool"><div class="tico"><img src="assets/hi_facebook.png" alt="Facebook"></div><span>Facebook</span></div><div class="tool"><div class="tico"><img src="assets/hi_tiktok.png" alt="TikTok"></div><span>TikTok</span></div><div class="tool"><div class="tico"><img class="wide" src="assets/logo_youtube.svg" alt="YouTube"></div><span>YouTube</span></div><div class="tool"><div class="tico"><img src="assets/hi_shopee.png" alt="Shopee"></div><span>Shopee</span></div><div class="tool"><div class="tico"><img src="assets/later_big.png" alt="Later"></div><span>Later</span></div><div class="tool"><div class="tico"><img src="assets/logo_linktree.svg" alt="Linktree"></div><span>Linktree</span></div><div class="tool"><div class="tico"><img src="assets/si_openai.png" alt="Codex"></div><span>Codex</span></div><div class="tool"><div class="tico"><img class="grok" src="assets/logo_grok_bot_clean.png" alt="Grok Bot"></div><span>Grok Bot</span></div><div class="tool"><div class="tico"><img src="assets/hi_google-slides.png" alt="Google Slides"></div><span>Google Slides</span></div><div class="tool"><div class="tico"><img class="wide" src="assets/logo_monday.svg" alt="Monday.com"></div><span>Monday.com</span></div><div class="tool"><div class="tico"><img class="wide" src="assets/logo_klaviyo.svg" alt="Klaviyo"></div><span>Klaviyo</span></div></div>
+</section>
+
+<footer>
+  <div class="frow">
+    <div><div class="fname">Mary Nicole Lumanlan</div><div class="frole">Digital Marketing &amp; E-Commerce Specialist · Singapore</div></div>
+    <div class="fcontact"><a href="mailto:Lumanlan.marynicole@gmail.com">Lumanlan.marynicole@gmail.com</a><a href="https://wa.me/6587904486" target="_blank" rel="noopener noreferrer">WhatsApp: +65 8790 4486</a></div>
+  </div>
+  <div class="fnav"><div class="links"><a href="index.html">Home</a><a href="content-creation.html">Content Creation</a><a class="on" href="social-media.html">Social Media</a><a href="paid-ads.html">Paid Ads</a><a href="graphic-design.html">Marketing Creatives</a></div><div>★ Let's work together ★</div></div>
+</footer>
+<script src="js/site.js"></script>
+</body></html>

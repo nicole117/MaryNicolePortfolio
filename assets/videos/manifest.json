@@ -1,0 +1,352 @@
+{
+  "chia": {
+    "featured": [
+      {
+        "slot": "chia_phone",
+        "video": "chia/v14044g50000cvmhghnog65tk2kb0ap0.mp4",
+        "poster": "chia/v14044g50000cvmhghnog65tk2kb0ap0.jpg",
+        "original_name": "v14044g50000cvmhghnog65tk2kb0ap0.MP4"
+      }
+    ],
+    "gallery": [
+      {
+        "video": "chia/v14044g50000cvmhghnog65tk2kb0ap0.mp4",
+        "poster": "chia/v14044g50000cvmhghnog65tk2kb0ap0.jpg",
+        "original_name": "v14044g50000cvmhghnog65tk2kb0ap0.MP4",
+        "duration_sec": 36.94
+      },
+      {
+        "video": "chia/tcp-2.mp4",
+        "poster": "chia/tcp-2.jpg",
+        "original_name": "TCP 2.mov",
+        "duration_sec": 23.4
+      },
+      {
+        "video": "chia/tcp-4.mp4",
+        "poster": "chia/tcp-4.jpg",
+        "original_name": "TCP 4.mov",
+        "duration_sec": 18.77
+      },
+      {
+        "video": "chia/tcp-6.mp4",
+        "poster": "chia/tcp-6.jpg",
+        "original_name": "TCP 6.mov",
+        "duration_sec": 9.3
+      },
+      {
+        "video": "chia/tcp-7.mp4",
+        "poster": "chia/tcp-7.jpg",
+        "original_name": "TCP 7.mov",
+        "duration_sec": 16.4
+      },
+      {
+        "video": "chia/tcp-8.mp4",
+        "poster": "chia/tcp-8.jpg",
+        "original_name": "TCP 8.mov",
+        "duration_sec": 10.47
+      },
+      {
+        "video": "chia/tcp.mp4",
+        "poster": "chia/tcp.jpg",
+        "original_name": "TCP.mov",
+        "duration_sec": 8.6
+      }
+    ],
+    "count": 7
+  },
+  "nakoko": {
+    "featured": [
+      {
+        "slot": "nakoko_phone1",
+        "video": "nakoko/v14044g50000d01jpb7og65q8t8nlq00.mp4",
+        "poster": "nakoko/v14044g50000d01jpb7og65q8t8nlq00.jpg",
+        "original_name": "v14044g50000d01jpb7og65q8t8nlq00.MP4"
+      },
+      {
+        "slot": "nakoko_phone2",
+        "video": "nakoko/v14044g50000cvv3opfog65q4jo4rla0.mp4",
+        "poster": "nakoko/v14044g50000cvv3opfog65q4jo4rla0.jpg",
+        "original_name": "v14044g50000cvv3opfog65q4jo4rla0.MP4"
+      }
+    ],
+    "gallery": [
+      {
+        "video": "nakoko/v14044g50000d01jpb7og65q8t8nlq00.mp4",
+        "poster": "nakoko/v14044g50000d01jpb7og65q8t8nlq00.jpg",
+        "original_name": "v14044g50000d01jpb7og65q8t8nlq00.MP4",
+        "duration_sec": 12.59
+      },
+      {
+        "video": "nakoko/v14044g50000cvv3opfog65q4jo4rla0.mp4",
+        "poster": "nakoko/v14044g50000cvv3opfog65q4jo4rla0.jpg",
+        "original_name": "v14044g50000cvv3opfog65q4jo4rla0.MP4",
+        "duration_sec": 9.67
+      },
+      {
+        "video": "nakoko/nakoko-2.mp4",
+        "poster": "nakoko/nakoko-2.jpg",
+        "original_name": "NAKOKO 2.mov",
+        "duration_sec": 12.8
+      },
+      {
+        "video": "nakoko/nakoko-3.mp4",
+        "poster": "nakoko/nakoko-3.jpg",
+        "original_name": "NAKOKO 3.mov",
+        "duration_sec": 15.33
+      },
+      {
+        "video": "nakoko/nakoko-4.mp4",
+        "poster": "nakoko/nakoko-4.jpg",
+        "original_name": "NAKOKO 4.mov",
+        "duration_sec": 8.17
+      },
+      {
+        "video": "nakoko/nakoko-mov.mp4",
+        "poster": "nakoko/nakoko-mov.jpg",
+        "original_name": "NAKOKO.mov",
+        "duration_sec": 11.47
+      },
+      {
+        "video": "nakoko/nakoko-mp4.mp4",
+        "poster": "nakoko/nakoko-mp4.jpg",
+        "original_name": "NAKOKO.mp4",
+        "duration_sec": 12.2
+      },
+      {
+        "video": "nakoko/nakoko-underscore.mp4",
+        "poster": "nakoko/nakoko-underscore.jpg",
+        "original_name": "_NAKOKO.mov",
+        "duration_sec": 9.97
+      }
+    ],
+    "count": 8,
+    "note": "Slug note: 'NAKOKO.mov' -> nakoko-mov, 'NAKOKO.mp4' -> nakoko-mp4, '_NAKOKO.mov' -> nakoko-underscore (three distinct files that would otherwise share the slug 'nakoko')."
+  },
+  "butter": {
+    "featured": [
+      {
+        "slot": "butter_phone",
+        "video": "butter/butter-studio-2.mp4",
+        "poster": "butter/butter-studio-2.jpg",
+        "original_name": "Butter studio 2.mov"
+      }
+    ],
+    "gallery": [
+      {
+        "video": "butter/butter-studio-2.mp4",
+        "poster": "butter/butter-studio-2.jpg",
+        "original_name": "Butter studio 2.mov",
+        "duration_sec": 15.37
+      },
+      {
+        "video": "butter/bs-6.mp4",
+        "poster": "butter/bs-6.jpg",
+        "original_name": "BS 6.mov",
+        "duration_sec": 24.23
+      },
+      {
+        "video": "butter/bs.mp4",
+        "poster": "butter/bs.jpg",
+        "original_name": "BS.mov",
+        "duration_sec": 9.57
+      },
+      {
+        "video": "butter/butter-studio-3.mp4",
+        "poster": "butter/butter-studio-3.jpg",
+        "original_name": "Butter studio 3.mov",
+        "duration_sec": 7.3
+      },
+      {
+        "video": "butter/butter-studio-4.mp4",
+        "poster": "butter/butter-studio-4.jpg",
+        "original_name": "Butter studio 4.mov",
+        "duration_sec": 12.7
+      },
+      {
+        "video": "butter/butter-studio-5.mp4",
+        "poster": "butter/butter-studio-5.jpg",
+        "original_name": "Butter studio 5.mov",
+        "duration_sec": 14.8
+      },
+      {
+        "video": "butter/butter-studio-8.mp4",
+        "poster": "butter/butter-studio-8.jpg",
+        "original_name": "Butter studio 8.mov",
+        "duration_sec": 11.57
+      },
+      {
+        "video": "butter/butter-studio.mp4",
+        "poster": "butter/butter-studio.jpg",
+        "original_name": "Butter studio.mov",
+        "duration_sec": 14.0
+      },
+      {
+        "video": "butter/copy-9e19f82c-b796-4dfe-ae54-bd048a0716c4-8.mp4",
+        "poster": "butter/copy-9e19f82c-b796-4dfe-ae54-bd048a0716c4-8.jpg",
+        "original_name": "copy_9E19F82C-B796-4DFE-AE54-BD048A0716C4 8.mov",
+        "duration_sec": 41.97
+      },
+      {
+        "video": "butter/copy-9e19f82c-b796-4dfe-ae54-bd048a0716c4-9.mp4",
+        "poster": "butter/copy-9e19f82c-b796-4dfe-ae54-bd048a0716c4-9.jpg",
+        "original_name": "copy_9E19F82C-B796-4DFE-AE54-BD048A0716C4 9.mov",
+        "duration_sec": 11.07
+      }
+    ],
+    "count": 10
+  },
+  "creme": {
+    "featured": [
+      {
+        "slot": "creme_phone1",
+        "video": "creme/creme-and-cone.mp4",
+        "poster": "creme/creme-and-cone.jpg",
+        "original_name": "Creme and cone.mov"
+      },
+      {
+        "slot": "creme_phone2",
+        "video": "creme/creme-and-cone-2.mp4",
+        "poster": "creme/creme-and-cone-2.jpg",
+        "original_name": "Creme and cone 2.mov"
+      }
+    ],
+    "gallery": [
+      {
+        "video": "creme/creme-and-cone.mp4",
+        "poster": "creme/creme-and-cone.jpg",
+        "original_name": "Creme and cone.mov",
+        "duration_sec": 16.33
+      },
+      {
+        "video": "creme/creme-and-cone-2.mp4",
+        "poster": "creme/creme-and-cone-2.jpg",
+        "original_name": "Creme and cone 2.mov",
+        "duration_sec": 20.37
+      },
+      {
+        "video": "creme/candc-10.mp4",
+        "poster": "creme/candc-10.jpg",
+        "original_name": "C&C 10.mov",
+        "duration_sec": 8.1
+      },
+      {
+        "video": "creme/candc-11.mp4",
+        "poster": "creme/candc-11.jpg",
+        "original_name": "C&C 11.mov",
+        "duration_sec": 17.53
+      },
+      {
+        "video": "creme/candc-12.mp4",
+        "poster": "creme/candc-12.jpg",
+        "original_name": "C&C 12.mov",
+        "duration_sec": 20.77
+      },
+      {
+        "video": "creme/candc-13.mp4",
+        "poster": "creme/candc-13.jpg",
+        "original_name": "C&C 13.mov",
+        "duration_sec": 11.97
+      },
+      {
+        "video": "creme/candc-14.mp4",
+        "poster": "creme/candc-14.jpg",
+        "original_name": "C&C 14.mov",
+        "duration_sec": 12.6
+      },
+      {
+        "video": "creme/candc-15.mp4",
+        "poster": "creme/candc-15.jpg",
+        "original_name": "C&C 15.mov",
+        "duration_sec": 11.13
+      },
+      {
+        "video": "creme/candc-6.mp4",
+        "poster": "creme/candc-6.jpg",
+        "original_name": "C&C 6.mov",
+        "duration_sec": 8.83
+      },
+      {
+        "video": "creme/candc-7.mp4",
+        "poster": "creme/candc-7.jpg",
+        "original_name": "C&C 7.mov",
+        "duration_sec": 6.93
+      },
+      {
+        "video": "creme/candc-8.mp4",
+        "poster": "creme/candc-8.jpg",
+        "original_name": "C&C 8.mov",
+        "duration_sec": 11.23
+      },
+      {
+        "video": "creme/candc-9.mp4",
+        "poster": "creme/candc-9.jpg",
+        "original_name": "C&C 9.mov",
+        "duration_sec": 20.03
+      }
+    ],
+    "count": 12,
+    "note": "'Creme and cone.mov' was stored in the NAKOKO Drive folder but its content is Creme & Cone (halal-certified gelato display) and matches creme_phone1, so it was moved to creme."
+  },
+  "peak360": {
+    "featured": [],
+    "gallery": [
+      {
+        "video": "peak360/img-2394.mp4",
+        "poster": "peak360/img-2394.jpg",
+        "original_name": "IMG_2394.mov",
+        "duration_sec": 13.1
+      },
+      {
+        "video": "peak360/peak360-2.mp4",
+        "poster": "peak360/peak360-2.jpg",
+        "original_name": "Peak360 2.mov",
+        "duration_sec": 19.57
+      },
+      {
+        "video": "peak360/peak360-3.mp4",
+        "poster": "peak360/peak360-3.jpg",
+        "original_name": "Peak360 3.mov",
+        "duration_sec": 18.03
+      },
+      {
+        "video": "peak360/peak360-4.mp4",
+        "poster": "peak360/peak360-4.jpg",
+        "original_name": "Peak360 4.mov",
+        "duration_sec": 14.0
+      },
+      {
+        "video": "peak360/peak360-5.mp4",
+        "poster": "peak360/peak360-5.jpg",
+        "original_name": "Peak360 5.mov",
+        "duration_sec": 13.4
+      }
+    ],
+    "count": 5,
+    "note": "No phone mockup; Content Creation shows the Before/After grid. All 5 videos go in the See More gallery."
+  },
+  "strongcore": {
+    "featured": [
+      {
+        "slot": "strong_phone1",
+        "video": "strongcore/right-pov-u-found-a-kettle-under-40.mp4",
+        "poster": "strongcore/right-pov-u-found-a-kettle-under-40.jpg",
+        "original_name": "RIGHT - pov u found a kettle under $40.mp4"
+      }
+    ],
+    "gallery": [
+      {
+        "video": "strongcore/right-pov-u-found-a-kettle-under-40.mp4",
+        "poster": "strongcore/right-pov-u-found-a-kettle-under-40.jpg",
+        "original_name": "RIGHT - pov u found a kettle under $40.mp4",
+        "duration_sec": 28.84
+      }
+    ],
+    "count": 1,
+    "note": "strong_phone1 (LEFT phone) shows the kettle 'POV: You found a digital kettle under $40' clip = RIGHT - pov u found a kettle under $40.mp4. strong_phone2 (RIGHT phone, woman with suitcase + 'travelling' caption) has no matching source video in the Drive folder."
+  },
+  "_meta": {
+    "encoding": "H.264 (libx264) yuv420p, +faststart, 30fps, AAC mono 64k; width 420px",
+    "poster": "JPG frame at 0.5s",
+    "paths": "relative to videos_web/ (archive root)"
+  }
+}

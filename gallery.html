@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="color-scheme" content="light">
+<style>html, body { background-color: #FFFDF7; color-scheme: light; }</style>
+<script src="assets/page-transitions.js"></script>
+<meta charset="utf-8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brand Videos — Mary Nicole Lumanlan</title>
+<meta name="description" content="Playable brand reels from Mary Nicole Lumanlan’s content creation portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rowdies:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--gbg:#FFF8F0;--gaccent:#E06324;--gink:#E06324;--gpill:#FCE3D2}
+body{width:1366px;background:var(--gbg);font-family:Inter,sans-serif;color:#18181B}
+img,video{display:block}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 72px;background:rgba(255,255,255,.72);border-bottom:2.5px solid #18181B}
+.brand{display:flex;align-items:center;gap:12px;font-family:Rowdies;font-size:22px;text-decoration:none;color:inherit}
+.brand .dot{width:34px;height:34px;border-radius:50%;background:#111;color:#FBF2A8;display:flex;align-items:center;justify-content:center;font-size:15px}
+.navlinks{display:flex;align-items:center;gap:6px;background:#fff;border:2px solid #111;border-radius:999px;padding:6px 8px;box-shadow:4px 4px 0 #111}
+.navlinks a{font-size:14.5px;font-weight:650;padding:7px 15px;border-radius:999px;color:#111;text-decoration:none}
+.navlinks a.on{background:#111;color:#fff}
+.ghero{padding:36px 72px 28px;background:var(--gbg);border-bottom:2.5px solid #18181B}
+.back{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2.5px solid #18181B;border-radius:999px;padding:8px 16px;font-weight:800;font-size:14px;text-decoration:none;color:#18181B;box-shadow:3px 3px 0 #18181B}
+.back svg{width:16px;height:16px;max-width:none}
+.ghead{margin-top:28px;display:flex;align-items:center;gap:22px}
+.glogo{height:92px;display:flex;align-items:center}
+.glogo.chip{background:#fff;border:2.5px solid #F2C94C;border-radius:22px;padding:10px 16px;box-shadow:5px 5px 0 #F2C94C}
+.glogo img{max-height:84px;max-width:280px;object-fit:contain}
+.ghead h1{font-family:Rowdies;font-weight:700;font-size:56px;line-height:1;color:var(--gink)}
+.count{display:inline-flex;margin-top:10px;border:2px solid #18181B;border-radius:999px;padding:5px 13px;font-size:13px;font-weight:800;letter-spacing:1px;text-transform:uppercase;background:var(--gpill);box-shadow:3px 3px 0 #18181B}
+.switch{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
+.bpill{display:inline-flex;align-items:center;border:2px solid #18181B;border-radius:999px;padding:7px 14px;background:#fff;color:#18181B;text-decoration:none;font-weight:800;font-size:13.5px;box-shadow:3px 3px 0 #18181B}
+.bpill.on{background:var(--pillbg, #18181B);color:var(--pillfg, #fff)}
+.gbody{padding:36px 72px 72px}
+#gallery-status{font-weight:700;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+.reel{display:flex;flex-direction:column;align-items:center;gap:12px}
+.reelphone{position:relative;width:100%;aspect-ratio:9/16;background:#111;border:2.5px solid #18181B;border-radius:28px;padding:8px;box-shadow:6px 6px 0 #18181B;overflow:hidden}
+.reelphone video{width:100%;height:100%;object-fit:cover;border-radius:20px;background:#000;cursor:pointer}
+.reelplay{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;border:2.5px solid #18181B;background:#FBF2A8;box-shadow:3px 3px 0 #18181B;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.reelplay svg{width:26px;height:26px;max-width:none}
+.reel.is-playing .reelplay{opacity:0;pointer-events:none}
+.reelctrl{position:absolute;right:14px;bottom:14px;display:none;gap:6px;z-index:3}
+.reel.is-playing .reelctrl{display:flex}
+.reelbtn{width:32px;height:32px;border-radius:50%;border:2px solid #18181B;background:#FBF2A8;box-shadow:2px 2px 0 #18181B;display:inline-flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
+.reelbtn svg{width:15px;height:15px;max-width:none}
+.reelbtn .ico-play,.reelbtn .ico-sound{display:none}
+.reel.is-playing .reelpause .ico-play{display:none}
+.reel.is-playing .reelpause .ico-pause{display:block}
+.reel:not(.is-playing) .reelpause .ico-play{display:block}
+.reel:not(.is-playing) .reelpause .ico-pause{display:none}
+.reel.is-unmuted .reelmute .ico-muted{display:none}
+.reel.is-unmuted .reelmute .ico-sound{display:block}
+.reelbtn:focus-visible,.reelplay:focus-visible{outline:3px solid #18181B;outline-offset:2px}
+.flow{display:flex;flex-direction:column;gap:42px}
+.gsec h2{font-family:Rowdies;font-size:42px;line-height:1;color:var(--gink);margin-bottom:22px;text-align:center}
+.gintro{max-width:720px;margin:-6px auto 22px;text-align:center;font-size:16px;line-height:1.5;font-weight:650}
+.grow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;align-items:start}
+.grow.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:860px;margin:0 auto}
+.reelcopy{text-align:center;max-width:280px}
+.reelcopy h3{font-family:Rowdies;font-size:20px;line-height:1.15;color:var(--gink);margin-bottom:8px}
+.reelcopy p{font-size:15px;line-height:1.45;font-weight:600;color:#18181B}
+.reelstill{width:100%;border:2.5px solid #18181B;border-radius:18px;overflow:hidden;box-shadow:6px 6px 0 #18181B;background:#fff}
+.reelstill img{width:100%;height:auto}
+.gstats{background:var(--gstatsbg);color:var(--gstatsfg);border:2.5px solid #18181B;border-radius:28px;padding:28px 32px;box-shadow:6px 6px 0 #18181B;max-width:760px;margin:0 auto;text-align:center}
+.gstats.has-shot{max-width:980px}
+.gstats h2{font-family:Rowdies;font-size:36px;line-height:1;margin-bottom:14px}
+.gstats p{font-size:16px;line-height:1.5;font-weight:650;margin-top:10px}
+.ganalytics{margin:20px auto 0;background:#fff;border:2.5px solid #18181B;border-radius:18px;box-shadow:5px 5px 0 #18181B;overflow:hidden;max-width:100%}
+.ganalytics img{display:block;width:100%;height:auto}
+.ganalytics.tall{max-width:360px}
+body[data-brand="butter"] .reelphone,body[data-brand="butter"] .gstats,body[data-brand="butter"] .reelstill{box-shadow:6px 6px 0 #18181B}
+footer{background:#111;color:#fff;padding:46px 72px 40px}
+.frow{display:flex;justify-content:space-between;align-items:center}
+.fname{font-family:Rowdies;font-size:34px;color:#FBF2A8}
+.frole{margin-top:6px;font-size:15px;font-weight:500;color:#ddd}
+.fcontact{display:flex;flex-direction:column;gap:8px;font-size:16px;font-weight:600;text-align:right}
+.fcontact a{color:#fff}
+.fnav{margin-top:30px;padding-top:22px;border-top:1px solid #444;display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600;color:#ddd}
+.fnav .links{display:flex;gap:26px}
+.fnav a{color:#ddd;text-decoration:none}
+.fnav a.on{color:#fff}
+@media (max-width:1100px){
+  .nav,.ghero,.gbody,footer{padding-left:36px;padding-right:36px}
+  .grow,.grow.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gsec h2{font-size:34px}
+  .ghead h1{font-size:44px}
+  .nav{height:auto;padding-top:14px;padding-bottom:14px;gap:12px;flex-wrap:wrap}
+}
+@media (max-width:820px){
+  .navlinks{flex-wrap:wrap;justify-content:center}
+  .ghead{flex-direction:column;align-items:flex-start}
+  .frow,.fnav{flex-direction:column;align-items:flex-start;gap:16px}
+  .fcontact{text-align:left}
+}
+@media (max-width:520px){
+  .grow,.grow.two{grid-template-columns:1fr;gap:22px}
+  .gsec h2{font-size:30px}
+  .nav,.ghero,.gbody,footer{padding-left:16px;padding-right:16px}
+  .ghead h1{font-size:36px}
+}
+@media (max-width:360px){
+  .grow,.grow.two{grid-template-columns:1fr}
+}
+</style>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="index.html">Mary Nicole Lumanlan</a>
+  <div class="navlinks">
+    <a href="index.html">Home</a>
+    <a class="on" href="content-creation.html">Content Creation</a>
+    <a href="social-media.html">Social Media</a>
+    <a href="paid-ads.html">Paid Ads</a>
+    <a href="graphic-design.html">Marketing Creatives</a>
+  </div>
+</nav>
+<section class="ghero">
+  <a class="back" id="back-link" href="content-creation.html">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#18181B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6 9 12l6 6"/></svg>
+    Back to Content Creation
+  </a>
+  <div class="ghead">
+    <div class="glogo"><img id="brand-logo" alt=""></div>
+    <div>
+      <h1 id="brand-title">Brand Videos</h1>
+      <div class="count" id="brand-count">Videos</div>
+    </div>
+  </div>
+  <div class="switch" id="brand-switch"></div>
+</section>
+<section class="gbody">
+  <p id="gallery-status">Loading videos…</p>
+  <div class="grid" id="gallery-grid"></div>
+</section>
+<footer>
+  <div class="frow">
+    <div><div class="fname">Mary Nicole Lumanlan</div><div class="frole">Digital Marketing &amp; E-Commerce Specialist · Singapore</div></div>
+    <div class="fcontact"><a href="mailto:Lumanlan.marynicole@gmail.com">Lumanlan.marynicole@gmail.com</a><a href="https://wa.me/6587904486" target="_blank" rel="noopener noreferrer">WhatsApp: +65 8790 4486</a></div>
+  </div>
+  <div class="fnav"><div class="links"><a href="index.html">Home</a><a class="on" href="content-creation.html">Content Creation</a><a href="social-media.html">Social Media</a><a href="paid-ads.html">Paid Ads</a><a href="graphic-design.html">Marketing Creatives</a></div><div>★ Let's work together ★</div></div>
+</footer>
+<script src="js/site.js"></script>
+<script src="js/gallery.js"></script>
+</body>
+</html>
